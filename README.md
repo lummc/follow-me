@@ -22,7 +22,7 @@ Para sacarlo, usá el botón **Cerrar** o recargá la página.
 
 ## Antes de pegar código en la consola
 
-El navegador e Instagram muestran una advertencia, y tienen razón: el código que pegás ahí puede actuar con tu cuenta. Pegá solo código que puedas leer o que alguien de confianza haya revisado.
+El navegador e Instagram muestran una advertencia: el código que pegás ahí puede actuar con tu cuenta. Pegá solo código que puedas leer o que alguien de confianza haya revisado.
 
 Por eso este script está publicado sin ofuscar. Podés comprobar que:
 
